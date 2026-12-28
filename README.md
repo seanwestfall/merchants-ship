@@ -1,6 +1,25 @@
 # merchant-ship
 A repo to keep track of 3D models of merchant ships
 
+## Interactive VLCC model
+
+The [VLCC Python generator](ships/VLCC/vlcc.py) creates a detailed, generic crude
+oil tanker and opens an offline 3D viewer in your browser. Drag to rotate, scroll
+to zoom, and right-drag to pan.
+
+From the repository root, using Python 3.10 or newer:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r ships/VLCC/requirements.txt
+python ships/VLCC/vlcc.py
+```
+
+The viewer includes preset camera angles, optional part labels, a water plane,
+and a reference grid. You can also export the model as OBJ for other 3D tools.
+See the [VLCC instructions](ships/VLCC/README.md) for details.
+
 # Commercial Vessel Classifications
 
 A reference table and visual breakdown of major commercial ship types.

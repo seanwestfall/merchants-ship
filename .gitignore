@@ -211,6 +211,9 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Generated VLCC viewer (rebuild with ships/VLCC/vlcc.py)
+ships/VLCC/vlcc.html
+
 # PyPI configuration file
 .pypirc
 
